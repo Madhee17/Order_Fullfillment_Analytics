@@ -225,7 +225,9 @@ Full supporting tables and sample sizes are documented in [`reports/analysis_rep
 - [`documentation/data_preparation_guide.md`](documentation/data_preparation_guide.md) — Cleaning & multi-grain pipeline instructions
 - [`documentation/sql_documentation.md`](documentation/sql_documentation.md) — SQLite schema & SQL query reference
 - [`documentation/dashboard_usage_guide.md`](documentation/dashboard_usage_guide.md) — Streamlit dashboard guide
+- [`documentation/demo_and_interview_guide.md`](documentation/demo_and_interview_guide.md) — 5–7 min demo script, walkthrough sequence & interview Q&A
 - [`reports/kpi_dictionary.md`](reports/kpi_dictionary.md) — Formal KPI formulas, denominators & exclusions
 - [`reports/analysis_report.md`](reports/analysis_report.md) — Full exploratory business analysis report
+- [`reports/final_presentation_outline.md`](reports/final_presentation_outline.md) — 15-section internship project presentation outline
 - [`reports/phase4_sql_vs_python_comparison.md`](reports/phase4_sql_vs_python_comparison.md) — SQL vs. Python reconciliation (`abs_diff = 0.0`)
 - [`reports/validation_report.md`](reports/validation_report.md) — 13-check Senior Data Quality validation report (`47 / 47` tests passed)
