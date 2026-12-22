@@ -1,0 +1,43 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary and unnecessary generated files
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Raw datasets, processed files, and SQLite database binaries (preserve folders via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+database/*
+!database/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets & environment variables
+.env
+.env.*
+.streamlit/secrets.toml
